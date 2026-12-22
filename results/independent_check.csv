@@ -1,0 +1,27 @@
+check,independent,pipeline,ok
+world cases,676570149,676570149,True
+world deaths,6881802,6881802,True
+negative daily cells,171,171,True
+case peak date,2022-01-24,2022-01-24,True
+case peak value,3436897.1428571427,3436897.1428571427,True
+death peak date,2021-01-26,2021-01-26,True
+death peak value,14859.857142857143,14859.857142857143,True
+cum cases end-2021,288728291,288728291,True
+cum deaths end-2022,6693376,6693376,True
+CFR 2020 %,2.2700027221741603,2.2700027221741603,True
+CFR 2022 %,0.32936240867670047,0.32936240867670047,True
+z statistic,1943.6598786155025,1943.6598786155025,True
+best lag (days),7,7,True
+best lag r,0.2605214629599863,0.26052146295998635,True
+top cases country,US,US,True
+India cases,44690738,44690738,True
+India deaths,530779,530779,True
+India Delta peak date,2021-05-08,2021-05-08,True
+India Delta peak,391232.0,391232.0,True
+India Omicron peak date,2022-01-25,2022-01-25,True
+India Omicron peak,311982.14285714284,311982.14285714284,True
+US top-4 states,"['Arizona', 'Oklahoma', 'Mississippi', 'West Virginia']","['Arizona', 'Oklahoma', 'Mississippi', 'West Virginia']",True
+US lowest state,Hawaii,Hawaii,True
+Arizona rate,454.77795056463935,454.77795056463935,True
+Hawaii rate,130.02587804547304,130.02587804547304,True
+American Samoa rate,61.10601894286587,61.10601894286587,True
